@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content%}
+    <h1>Welcome page this is html page</h1>
+    <h1>{{name}}</h1>
+    <p>Age:{{age}} Salary: {{salary}}</p>
+   
+    {% for student in students %}
+    <p>{{student}}</p>
+    {% endfor %}
+    
+    <p>{{data.name}}</p>
+    <p>{{data.address.city}}</p>
+
+    {% if age>=18 %}
+    <h2>Eligible</h2>
+    {% else %}
+    <h2>Not Eligible</h2>
+    {% endif %}
+
+    {% for emp in employee %}
+    {% if emp.salary > 50000%}
+    <p>{{emp.name}} is Senior employee with salary {{emp.salary}}</p>
+    {% else %}
+    <p>{{emp.name}} is junior employee with salary {{emp.salary}}</p>
+    {% endif %}
+    {% endfor %}
+{% endblock %}
