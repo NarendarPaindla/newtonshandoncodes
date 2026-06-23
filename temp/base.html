@@ -6,23 +6,12 @@
     <title>Document</title>
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="">Home</a></li>
-                <li><a href="">contact</a></li>
-                <li><a href="">about</a></li>
-                <li><a href=""></a>project</a></li>
-            </ul>
-        </nav>
-    </header>
+    {% include "navbar.html" %}
 
     {% block content %}
 
     {% endblock %}
-
-    <footer>
-        <p>Copyright at Narendar</p>
-    </footer>
+     {% include "footer.html" %}
+    
 </body>
 </html>

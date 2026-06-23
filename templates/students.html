@@ -1,11 +1,22 @@
-<h1>Students</h1>
+<!DOCTYPE html>
+<html>
+<body>
 
-<ul>
+<h1>Student List</h1>
 
-{% for student in students %}
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+    </tr>
 
-<li>{{ student }}</li>
+    {% for student in students %}
+    <tr>
+        <td>{{ student.id }}</td>
+        <td>{{ student.name }}</td>
+    </tr>
+    {% endfor %}
+</table>
 
-{% endfor %}
-
-</ul>
+</body>
+</html>
